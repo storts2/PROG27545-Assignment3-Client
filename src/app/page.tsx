@@ -39,7 +39,7 @@ export default function Home() {
                         <TableRow key={book.itemId}>
                             <TableCell>{book.bookTitle}</TableCell>
                             <TableCell className="text-right">
-                                <Link href={`/books/${book.itemId}`}>Details</Link>
+                                <Link href={`/books/${book.itemId}`}>Click Here To See Details</Link>
                             </TableCell>
                         </TableRow>
                     )
